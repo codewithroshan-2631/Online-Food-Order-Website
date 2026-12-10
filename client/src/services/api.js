@@ -8,7 +8,11 @@ export const setToken = (token, remember) => {
 };
 export const clearToken = () => { localStorage.removeItem(TOKEN_KEY); sessionStorage.removeItem(TOKEN_KEY); };
 
-const api = axios.create({ baseURL: import.meta.env.VITE_API_URL || 'http://localhost:5000/api' });
+// In production the Vercel frontend and API share a domain. Keep the local
+// Express URL as the development fallback.
+const api = axios.create({
+  baseURL: process.env.NEXT_PUBLIC_API_URL || (process.env.NODE_ENV === 'development' ? 'http://localhost:5000/api' : '/api'),
+});
 
 api.interceptors.request.use((config) => {
   const token = getToken();

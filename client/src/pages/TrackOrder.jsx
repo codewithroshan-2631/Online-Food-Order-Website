@@ -1,15 +1,17 @@
 import { useCallback, useEffect, useState } from 'react';
+import dynamic from 'next/dynamic';
 import { Link, useParams } from 'react-router-dom';
 import toast from 'react-hot-toast';
 import { MapPinOff, Phone } from 'lucide-react';
 import api, { errMsg } from '../services/api';
 import { getSocket } from '../services/socket';
 import StatusTimeline from '../components/StatusTimeline';
-import MapView from '../components/MapView';
 import ReviewModal from '../components/ReviewModal';
 import { PageLoader } from '../components/Skeleton';
 import Empty from '../components/Empty';
 import { STATUS_COLOR, STATUS_LABEL, fmtDate, fmtTime, money } from '../utils/format';
+
+const MapView = dynamic(() => import('../components/MapView'), { ssr: false });
 
 export default function TrackOrder() {
   const { id } = useParams();

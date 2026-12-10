@@ -1,0 +1,158 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Install Next.js client dependencies",
+			"type": "shell",
+			"command": "npm install --prefix client",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Install Next.js client dependencies retry",
+			"type": "shell",
+			"command": "npm install --prefix client --no-audit --no-fund",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Build Next.js client",
+			"type": "shell",
+			"command": "npm run build --prefix client",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Build Next.js client directly",
+			"type": "shell",
+			"command": "node client/node_modules/next/dist/bin/next build",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Build Next.js client from directory",
+			"type": "shell",
+			"command": "Set-Location client; node node_modules/next/dist/bin/next build",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Rebuild Next.js client",
+			"type": "shell",
+			"command": "Set-Location client; node node_modules/next/dist/bin/next build",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Build Next.js client after route fix",
+			"type": "shell",
+			"command": "Set-Location client; node node_modules/next/dist/bin/next build",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Build Next.js client after layout fix",
+			"type": "shell",
+			"command": "Set-Location client; node node_modules/next/dist/bin/next build",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Verify final Next.js build",
+			"type": "shell",
+			"command": "Set-Location client; node node_modules/next/dist/bin/next build",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Run server pricing tests",
+			"type": "shell",
+			"command": "Set-Location server; node --test tests/pricing.test.js",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "test"
+		},
+		{
+			"label": "Verify one-command install",
+			"type": "shell",
+			"command": "npm run install:all",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Start backend and frontend together",
+			"type": "shell",
+			"command": "npm run dev",
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Verify root dev command",
+			"type": "shell",
+			"command": "npm run dev",
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Verify single-command startup",
+			"type": "shell",
+			"command": "npm run dev",
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Find verification server processes",
+			"type": "shell",
+			"command": "Get-CimInstance Win32_Process -Filter \"Name='node.exe'\" | Where-Object { $_.CommandLine -match 'scripts/dev.js|next dev|server.js' } | Select-Object ProcessId,CommandLine",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "List verification server processes",
+			"type": "shell",
+			"command": "Get-CimInstance Win32_Process | Where-Object { $_.Name -eq 'node.exe' -and $_.CommandLine -match 'scripts/dev.js|next dev|server.js' } | Select-Object ProcessId,CommandLine",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Stop verification servers",
+			"type": "shell",
+			"command": "Stop-Process -Id 1144,26484,28148,24408 -Force",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Verify one-command install after fix",
+			"type": "shell",
+			"command": "npm run install:all",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{},
+		{
+			"label": "Remove unused concurrently dependency",
+			"type": "shell",
+			"command": "npm uninstall concurrently --save-dev",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}

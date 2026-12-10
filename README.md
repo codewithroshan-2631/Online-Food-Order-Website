@@ -4,7 +4,7 @@ Customer app, Admin panel, Restaurant-owner dashboard and Delivery-partner panel
 **Payments: Cash on Delivery only** (no online gateway). Order tracking uses **Socket.IO** and the delivery partner's **real device GPS**.
 
 ## Stack
-React 18 · Vite · Tailwind CSS 3 · React Router · Context API · Axios · Framer Motion · Recharts · Leaflet (OpenStreetMap) ·
+React 18 · Next.js 15 · Tailwind CSS 3 · React Router · Context API · Axios · Framer Motion · Recharts · Leaflet (OpenStreetMap) ·
 Node · Express · MongoDB/Mongoose · JWT + bcrypt · Socket.IO · Multer + Cloudinary · Helmet · rate limiting · express-validator
 
 ## Quick start
@@ -15,10 +15,12 @@ npm run install:all                 # installs root, server and client dependenc
 cp server/.env.example server/.env  # then edit values (JWT_SECRET!)
 cp client/.env.example client/.env
 npm run seed                        # sample categories, restaurants, dishes, coupons, demo orders
-npm run dev                         # API on :5000, web app on :5173
+npm run dev                         # starts API on :5000 and Next.js web app on :3000
 ```
 
-Open http://localhost:5173
+Open http://localhost:3000
+
+`npm run install:all` installs all three package folders. `npm run dev` starts both the backend and frontend together; there is no need to run them in separate terminals.
 
 ### Demo accounts (created by `npm run seed`)
 | Role | Login | Password |
@@ -38,7 +40,7 @@ Coupons: `WELCOME50` (first order), `SAVE20`, `FLAT100`.
 | CLOUDINARY_* | optional. If empty, uploads are saved in `server/uploads` |
 | SMTP_*, MAIL_FROM | optional. If empty, verification / reset emails are printed in the server console |
 
-Client (`client/.env`): `VITE_API_URL`, `VITE_SOCKET_URL`.
+Client (`client/.env`): `NEXT_PUBLIC_API_URL`, `NEXT_PUBLIC_SOCKET_URL`.
 
 ## Order flow & real-time tracking
 `placed → confirmed → preparing → ready → assigned → picked_up → out_for_delivery → delivered` (+ `cancelled` / `rejected`)
@@ -72,6 +74,6 @@ Seed data stores Unsplash URLs in MongoDB (`server/data/images.js`). The seed gi
 
 ## Deployment checklist
 - Set a strong `JWT_SECRET`, `NODE_ENV=production`, correct `CLIENT_URL` / `SERVER_URL`
-- `npm run build` (client) and serve `client/dist` from any static host (set `VITE_API_URL` / `VITE_SOCKET_URL` first)
+- `npm run build` (client), then `npm run start` (Next.js) or deploy the `client` app to a Next.js host
 - Run the API behind HTTPS with WebSocket support; use MongoDB Atlas and Cloudinary in production
 - Configure SMTP for real verification / reset emails

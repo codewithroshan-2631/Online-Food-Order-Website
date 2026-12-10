@@ -1,5 +1,8 @@
 node_modules
 .env
+.env.local
+client/.env.local
 dist
+client/.next
 server/uploads/*
 !server/uploads/.gitkeep

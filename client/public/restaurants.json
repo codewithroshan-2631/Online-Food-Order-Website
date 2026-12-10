@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "name": "Royal Spice",
+    "image": "01_royal_spice.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Food Palace",
+    "image": "02_food_palace.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Urban Cafe & Bistro",
+    "image": "03_urban_cafe_and_bistro.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Spice Garden",
+    "image": "04_spice_garden.jpg"
+  },
+  {
+    "id": 5,
+    "name": "The Punjabi Dhaba",
+    "image": "05_the_punjabi_dhaba.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Italian Bites",
+    "image": "06_italian_bites.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Dragon Wok",
+    "image": "07_dragon_wok.jpg"
+  },
+  {
+    "id": 8,
+    "name": "The Grill House",
+    "image": "08_the_grill_house.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Pizza Hub",
+    "image": "09_pizza_hub.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Burger Street",
+    "image": "10_burger_street.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Tandoori Treat",
+    "image": "11_tandoori_treat.jpg"
+  },
+  {
+    "id": 12,
+    "name": "South Indian Delight",
+    "image": "12_south_indian_delight.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Mughal Darbar",
+    "image": "13_mughal_darbar.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Cafe Bliss",
+    "image": "14_cafe_bliss.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Biryani House",
+    "image": "15_biryani_house.jpg"
+  },
+  {
+    "id": 16,
+    "name": "The Dessert Factory",
+    "image": "16_the_dessert_factory.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Mocha Cafe",
+    "image": "17_mocha_cafe.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Healthy Bites",
+    "image": "18_healthy_bites.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Taste of India",
+    "image": "19_taste_of_india.jpg"
+  },
+  {
+    "id": 20,
+    "name": "The Food Court",
+    "image": "20_the_food_court.jpg"
+  },
+  {
+    "id": 21,
+    "name": "Sky Lounge",
+    "image": "21_sky_lounge.jpg"
+  },
+  {
+    "id": 22,
+    "name": "Royal Kitchen",
+    "image": "22_royal_kitchen.jpg"
+  },
+  {
+    "id": 23,
+    "name": "The Spice Route",
+    "image": "23_the_spice_route.jpg"
+  },
+  {
+    "id": 24,
+    "name": "Flavour Town",
+    "image": "24_flavour_town.jpg"
+  },
+  {
+    "id": 25,
+    "name": "Zaitoon",
+    "image": "25_zaitoon.jpg"
+  },
+  {
+    "id": 26,
+    "name": "Noodle House",
+    "image": "26_noodle_house.jpg"
+  },
+  {
+    "id": 27,
+    "name": "Mexican Fiesta",
+    "image": "27_mexican_fiesta.jpg"
+  },
+  {
+    "id": 28,
+    "name": "Pasta Villa",
+    "image": "28_pasta_villa.jpg"
+  },
+  {
+    "id": 29,
+    "name": "Chinese Pavilion",
+    "image": "29_chinese_pavilion.jpg"
+  },
+  {
+    "id": 30,
+    "name": "Dilli Junction",
+    "image": "30_dilli_junction.jpg"
+  },
+  {
+    "id": 31,
+    "name": "Punjabi Affair",
+    "image": "31_punjabi_affair.jpg"
+  },
+  {
+    "id": 32,
+    "name": "Cafe Aroma",
+    "image": "32_cafe_aroma.jpg"
+  },
+  {
+    "id": 33,
+    "name": "Barbeque Nation",
+    "image": "33_barbeque_nation.jpg"
+  },
+  {
+    "id": 34,
+    "name": "Fresco's",
+    "image": "34_frescos.jpg"
+  },
+  {
+    "id": 35,
+    "name": "La Bella Italia",
+    "image": "35_la_bella_italia.jpg"
+  },
+  {
+    "id": 36,
+    "name": "The Roasted Bean",
+    "image": "36_the_roasted_bean.jpg"
+  },
+  {
+    "id": 37,
+    "name": "Sagar Ratna",
+    "image": "37_sagar_ratna.jpg"
+  },
+  {
+    "id": 38,
+    "name": "Spice Mania",
+    "image": "38_spice_mania.jpg"
+  },
+  {
+    "id": 39,
+    "name": "The Foodie's Den",
+    "image": "39_the_foodies_den.jpg"
+  },
+  {
+    "id": 40,
+    "name": "Ocean Breeze",
+    "image": "40_ocean_breeze.jpg"
+  },
+  {
+    "id": 41,
+    "name": "Garden Terrace",
+    "image": "41_garden_terrace.jpg"
+  },
+  {
+    "id": 42,
+    "name": "Annapurna",
+    "image": "42_annapurna.jpg"
+  },
+  {
+    "id": 43,
+    "name": "Tandoori Flames",
+    "image": "43_tandoori_flames.jpg"
+  },
+  {
+    "id": 44,
+    "name": "Grand Feast",
+    "image": "44_grand_feast.jpg"
+  }
+]

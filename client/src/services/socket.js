@@ -10,7 +10,7 @@ export function getSocket() {
   if (!socket || usedToken !== token) {
     if (socket) socket.disconnect();
     usedToken = token;
-    socket = io(import.meta.env.VITE_SOCKET_URL || 'http://localhost:5000', { auth: { token }, transports: ['websocket', 'polling'] });
+    socket = io(process.env.NEXT_PUBLIC_SOCKET_URL || 'http://localhost:5000', { auth: { token }, transports: ['websocket', 'polling'] });
   }
   return socket;
 }
